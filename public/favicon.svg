@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Pavan Interiors</title>
+  <rect width="64" height="64" rx="8" fill="#0b0a09"/>
+  <rect x="4" y="4" width="56" height="56" rx="5" fill="none" stroke="#c9a96a" stroke-width="1.6"/>
+  <path fill="#c9a96a" d="M13 11.5h17v3.4H13zM13 49.1h17v3.4H13z"/>
+  <path fill="#c9a96a" d="M17 13h19c9.5 0 15.2 5 15.2 12.7 0 8-6.4 13-16.4 13h-8V51H17V13Zm9.4 7.4v10.7h7.5c4.9 0 7.6-2.2 7.6-5.4 0-3.1-2.7-5.3-7.6-5.3h-7.5Z"/>
+  <circle cx="49" cy="47" r="2.6" fill="#f7f2e8"/>
+</svg>
